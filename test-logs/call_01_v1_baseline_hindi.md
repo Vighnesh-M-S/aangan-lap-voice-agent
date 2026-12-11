@@ -1,13 +1,13 @@
-# call 01 — v1 baseline, customer not intrested (hindi)
+# Call 01: v1 baseline, customer not intrested (Hindi)
 
-listened to this one again. it failed, pretty badly.
+I listened to this recording again. The call failed.
 
-voice is female but she said "bol raha hoon", which is a male verb. sounds off from the first line itself.
+The voice is female, but the agent said "bol raha hoon", which is a male verb. This sounded incorrect from the first line.
 
-she never said her name or the company name, so it just feels like a spam call. there was no real pitch either. customer said no once and she just accepted it and started wrapping up. hindi was too textbook too, stuff like "ruchi rakhte hain". nobody actually talks like that on a call.
+The agent did not give her name or the company name, so the call sounded like spam. There was no real pitch. The customer declined once, and the agent accpeted it and began to close. The Hindi was too textbook, for example "ruchi rakhte hain". That is not how people speak on a call.
 
-she also said goodbye twice and the call still didnt end.
+The agent also said goodbye twice, and the call still did not end.
 
-for v2: fix the gender thing, intro with name + company, give a proper pitch and one retry if they say no, use everyday hinglish, and turn the hangup prompt on.
+For v2, the gender should be corrected, the introduction should include the name and the company, there should be a proper pitch and one retry if the customer says no, the language should be everyday Hinglish, and the hangup prompt should be turned on.
 
-recording: call_01 (drive)
+Recording: call_01 (Drive)
